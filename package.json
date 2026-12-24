@@ -7,7 +7,6 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "deploy": "yarn build && gh-pages --dist dist --no-history --dotfiles",
     "test": "vitest"
   },
   "dependencies": {
@@ -24,7 +23,6 @@
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.4",
-    "gh-pages": "^6.3.0",
     "happy-dom": "^20.7.0",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
